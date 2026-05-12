@@ -1,0 +1,11 @@
+{
+  "id": "Sts2SilkenTressBackport",
+  "name": "StS2 Silken Tress Backport",
+  "author": "inggom",
+  "description": "베타에서 추가된 '비단 머리칼(Silken Tress)' 유물과 'Glam' 인챈트를 stable 빌드에 백포트. Neow 첫 방문의 보상 옵션 풀(PositiveOptions)에 후보로 추가됨. 베타 빌드에서는 vanilla SilkenTress 가 감지되어 자동으로 no-op 처리.",
+  "version": "v0.1.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": true
+}
