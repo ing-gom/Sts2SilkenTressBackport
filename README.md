@@ -1,5 +1,8 @@
 # Sts2SilkenTressBackport
 
+> ## ⚠️ Deprecated — no longer needed (as of game `0.107`)
+> Slay the Spire 2's stable branch reached **`0.107` (Steam build `23811903`)**, and **Silken Tress now ships in the stable build natively**. This backport is therefore obsolete. If left installed on `0.107+`, the mod **detects the vanilla relic and disables itself automatically** (no-op — safe to keep or remove). No further updates are planned; the repo is kept for historical reference and for players still on pre-`0.107` builds.
+
 A Slay the Spire 2 mod that backports the **Silken Tress** relic — added in the beta branch (`v0.105.x`) — to the current stable build, so stable players can pick it up at Neow.
 
 🇰🇷 [한국어 README](README.ko.md)
